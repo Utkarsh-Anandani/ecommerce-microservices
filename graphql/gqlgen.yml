@@ -1,0 +1,8 @@
+schema: schema.graphql
+
+models:
+  Account:
+    model: github.com/Utkarsh-Anandani/microservice-go/graphql.Account
+    fields:
+      orders:
+        resolver: true
